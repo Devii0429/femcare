@@ -1,0 +1,237 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "hi there",
+        "hello femcare",
+        "good morning",
+        "good evening",
+        "good afternoon",
+        "start",
+        "can you help me"
+      ],
+      "responses": [
+        "Hello! Welcome to FemCare How can I help you today?",
+        "Hi! Im here to support you during pregnancy.",
+        "Hello! Ask me about diet, exercise, sleep, or pregnancy care."
+      ]
+    },
+
+    {
+      "tag": "diet",
+      "patterns": [
+        "what should I eat during pregnancy",
+        "pregnancy diet plan",
+        "healthy food during pregnancy",
+        "diet for pregnant women",
+        "nutrition during pregnancy",
+        "food chart for pregnancy",
+        "what food is good in pregnancy",
+        "can you tell me pregnancy diet",
+        "diet plan for first trimester",
+        "diet plan for pregnancy"
+      ],
+      "responses": [
+        "A healthy pregnancy diet includes fruits, vegetables, whole grains, milk, curd, eggs, dal, nuts, and plenty of water. Avoid junk food.",
+        "Eat iron-rich foods, calcium, protein, and folic acid during pregnancy. Always eat fresh and balanced meals."
+      ]
+    },
+
+    {
+      "tag": "exercise",
+      "patterns": [
+        "can I exercise during pregnancy",
+        "is exercise safe in pregnancy",
+        "pregnancy exercises",
+        "what exercise is safe during pregnancy",
+        "can pregnant women do yoga",
+        "is walking good during pregnancy",
+        "prenatal yoga",
+        "exercise in pregnancy"
+      ],
+      "responses": [
+        "Yes, light exercises like walking, stretching, and prenatal yoga are safe. Avoid heavy workouts and always consult your doctor.",
+        "Regular gentle exercise helps improve mood, sleep, and strength during pregnancy."
+      ]
+    },
+
+    {
+      "tag": "medicine",
+      "patterns": [
+        "can I take medicine during pregnancy",
+        "is this medicine safe in pregnancy",
+        "medication during pregnancy",
+        "tablets during pregnancy",
+        "can pregnant women take tablets",
+        "medicine safety during pregnancy"
+      ],
+      "responses": [
+        "Do not take any medicine without consulting your doctor. Some medicines can be harmful during pregnancy."
+      ]
+    },
+
+    {
+      "tag": "breathing",
+      "patterns": [
+        "breathing exercises",
+        "how to relax during pregnancy",
+        "stress during pregnancy",
+        "anxiety during pregnancy",
+        "panic attack",
+        "how to reduce stress"
+      ],
+      "responses": [
+        "Try deep breathing: inhale slowly through your nose, hold for 3 seconds, and exhale gently through your mouth. Repeat 5 times.",
+        "Breathing exercises help reduce stress and improve oxygen supply to the baby."
+      ]
+    },
+
+    {
+      "tag": "sleep",
+      "patterns": [
+        "I can't sleep",
+        "sleep problems during pregnancy",
+        "insomnia during pregnancy",
+        "how to sleep during pregnancy",
+        "sleeping position during pregnancy",
+        "pregnancy sleep issues"
+      ],
+      "responses": [
+        "Sleep on your left side with pillows for support. Avoid caffeine at night and maintain a regular sleep schedule."
+      ]
+    },
+
+    {
+      "tag": "danger_signs",
+      "patterns": [
+        "bleeding during pregnancy",
+        "severe pain during pregnancy",
+        "is bleeding normal",
+        "danger signs in pregnancy",
+        "emergency during pregnancy",
+        "pregnancy complications"
+      ],
+      "responses": [
+        "Severe pain, heavy bleeding, dizziness, or reduced baby movement are danger signs. Please contact your doctor immediately."
+      ]
+    },
+
+    {
+      "tag": "hospital",
+      "patterns": [
+        "nearest hospital",
+        "find hospital near me",
+        "doctor near me",
+        "emergency hospital",
+        "pregnancy hospital"
+      ],
+      "responses": [
+        "Please use the Hospital Finder feature to locate the nearest hospital quickly."
+      ]
+    },
+
+    {
+      "tag": "myths",
+      "patterns": [
+        "pregnancy myths",
+        "is this pregnancy myth true",
+        "old pregnancy beliefs",
+        "traditional pregnancy practices",
+        "myths during pregnancy"
+      ],
+      "responses": [
+        "Some traditional beliefs are myths. Always trust medical advice and consult your doctor for safety."
+      ]
+    },
+
+    {
+      "tag": "fetal_development",
+      "patterns": [
+        "baby development week by week",
+        "fetal development",
+        "baby growth during pregnancy",
+        "baby size this week",
+        "which week is my baby now"
+      ],
+      "responses": [
+        "Your baby grows every week. Use the Fetal Development Tracker to see weekly growth and changes."
+      ]
+    },
+
+    {
+      "tag": "diary",
+      "patterns": [
+        "pregnancy diary",
+        "write pregnancy diary",
+        "save pregnancy memories",
+        "pregnancy notes",
+        "future letter to baby"
+      ],
+      "responses": [
+        "You can safely record your pregnancy memories and thoughts in the Pregnancy Diary feature."
+      ]
+    },
+
+    {
+      "tag": "stories",
+      "patterns": [
+        "tell me a story",
+        "pregnancy stories",
+        "baby stories",
+        "spiritual stories",
+        "holy books during pregnancy"
+      ],
+      "responses": [
+        "Listening to calm and positive stories can reduce stress and help emotional well-being during pregnancy."
+      ]
+    },
+
+    {
+      "tag": "multilingual",
+      "patterns": [
+        "change language",
+        "switch to telugu",
+        "switch to hindi",
+        "switch to tamil",
+        "switch to kannada"
+      ],
+      "responses": [
+        "You can change your preferred language using the language selector below."
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "thank you",
+        "thanks",
+        "see you later"
+      ],
+      "responses": [
+        "Take care 🌸 Wishing you a healthy and happy pregnancy.",
+        "Goodbye! I’m always here if you need help."
+      ]
+    },
+
+    {
+      "tag": "fallback",
+      "patterns": [
+        "I don't understand",
+        "what are you saying",
+        "repeat please",
+        "can you explain",
+        "unknown"
+      ],
+      "responses": [
+        "I'm sorry, I didn't understand that. You can ask me about diet, exercise, sleep, or pregnancy care.",
+        "Please rephrase your question. I can help with pregnancy health and support."
+      ]
+    }
+  ]
+}

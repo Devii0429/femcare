@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fetal Growth Tracker</title>
+</head>
+<body>
+    <h2>Fetal Growth Tracker</h2>
+
+    <p>Select Pregnancy Week:</p>
+    <select onchange="showWeek(this.value)">
+        <option value="">--Select--</option>
+        <option value="4">Week 4</option>
+        <option value="8">Week 8</option>
+        <option value="12">Week 12</option>
+        <option value="20">Week 20</option>
+        <option value="28">Week 28</option>
+    </select>
+
+    <p id="info"></p>
+
+    <script>
+        function showWeek(w) {
+            const data = {
+                "4": "Heart begins to beat.",
+                "8": "Hands and feet form.",
+                "12": "All organs are formed.",
+                "20": "Baby starts moving.",
+                "28": "Eyes can open and close."
+            };
+            document.getElementById("info").innerText = data[w] || "";
+        }
+    </script>
+
+    <br><a href="/">Back to Home</a>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Stories</title>
+</head>
+<body>
+
+<h2>Stories Page</h2>
+
+{% for story in stories %}
+  <h3>{{ story.title }}</h3>
+  <p>{{ story.content }}</p>
+{% endfor %}
+
+</body>
+</html>
